@@ -28,4 +28,16 @@ Pod::Spec.new do |s|
   s.dependency 'React-jsi'
   s.dependency 'React-callinvoker'
   install_modules_dependencies(s)
+
+  # RN 0.87 + Xcode 26 builds this pod as a framework with library evolution
+  # enabled. SwiftVerifyEmittedModuleInterface then recompiles NitroModules
+  # from its installed public headers. ArrayBuffer.hpp includes
+  # BorrowingReference.hpp, which Nitro does not export publicly, so
+  # verification fails with "'BorrowingReference.hpp' file not found".
+  current_xcconfig = s.attributes_hash['pod_target_xcconfig'] || {}
+  s.pod_target_xcconfig = current_xcconfig.merge({
+    "BUILD_LIBRARY_FOR_DISTRIBUTION" => "NO",
+    "SWIFT_EMIT_MODULE_INTERFACE" => "NO",
+    "OTHER_SWIFT_FLAGS" => "$(inherited) -no-verify-emitted-module-interface",
+  })
 end

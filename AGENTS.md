@@ -14,9 +14,9 @@ Skill path: `skills/react-native-alternate-app-icon/` (`SKILL.md`, `reference.md
 ## Package
 
 - **npm:** `react-native-alternate-app-icon`
-- **Peer:** `react-native-nitro-modules@0.32.0` (required; pin this version)
+- **Peer:** `react-native-nitro-modules@0.36.5` (required; pin this version; 0.36.2+ for RN 0.87)
 - **API:** `setIcon`, `getActiveIcon`, `getAllAlternativeIcons`, `resetIcon`
-- **RN:** ≥ 0.76 · **Platforms:** iOS, Android
+- **RN:** ≥ 0.76 (including 0.87) · **Platforms:** iOS, Android
 
 ## When editing this repo
 

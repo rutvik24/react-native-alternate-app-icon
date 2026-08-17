@@ -19,7 +19,7 @@ https://skills.sh/rutvik24/react-native-alternate-app-icon/react-native-alternat
 
 | Skill | Description |
 | --- | --- |
-| `react-native-alternate-app-icon` | Integrates react-native-alternate-app-icon (Nitro runtime app icon changer) in React Native apps — iOS CFBundleAlternateIcons, Android activity-alias, setIcon API, Nitro Modules 0.32. |
+| `react-native-alternate-app-icon` | Integrates react-native-alternate-app-icon (Nitro runtime app icon changer) in React Native apps — iOS CFBundleAlternateIcons, Android activity-alias, setIcon API, Nitro Modules 0.36. |
 
 ### Install
 

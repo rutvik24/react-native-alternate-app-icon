@@ -34,20 +34,20 @@ Docs: [For AI agents](https://rutvik24.github.io/react-native-alternate-app-icon
 | Requirement | Version |
 | --- | --- |
 | `react-native-alternate-app-icon` | **0.8.0+** (latest recommended) |
-| `react-native-nitro-modules` | **0.32.0** (peer dependency; pin this version) |
-| React Native | **0.76.0** or higher |
+| `react-native-nitro-modules` | **0.36.5** (peer; pin this version, ≥0.36.2 for RN 0.87) |
+| React Native | **0.76.0** or higher (including **0.87**) |
 | Node.js | **18.0.0** or higher |
 
-Native bindings in this library are generated with [Nitrogen](https://github.com/mrousavy/nitro) **0.32.0** for the Nitro Modules **0.32.x** Android/iOS APIs. Use a matching `react-native-nitro-modules` version in your app—mixing Nitro **0.35+** with a build targeting **0.32.x** can cause native compile errors.
+Native bindings in this library are generated with [Nitrogen](https://github.com/mrousavy/nitro) **0.36.5** for the Nitro Modules **0.36.x** Android/iOS APIs. Use a matching `react-native-nitro-modules` version in your app—mixing Nitro **0.36+** with a library build targeting **0.32.x** or **0.35.x** can cause native compile errors.
 
 See the [compatibility guide](https://rutvik24.github.io/react-native-alternate-app-icon/docs/getting-started/compatibility) for details.
 
 ## Installation
 
-Install the package along with its peer dependency (pin Nitro to **0.32.0**):
+Install the package along with its peer dependency (pin Nitro to **0.36.5**):
 
 ```bash
-bun add react-native-alternate-app-icon react-native-nitro-modules@0.32.0
+bun add react-native-alternate-app-icon react-native-nitro-modules@0.36.5
 ```
 
 For iOS, install CocoaPods dependencies:

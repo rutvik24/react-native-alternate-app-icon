@@ -4,7 +4,7 @@ description: >-
   Integrates react-native-alternate-app-icon (Nitro runtime app icon changer)
   in React Native apps. Use when adding alternate app icons, dynamic launcher
   icons, setIcon, getActiveIcon, iOS CFBundleAlternateIcons, Android
-  activity-alias, or Nitro Modules 0.32 setup.
+  activity-alias, or Nitro Modules 0.36 setup.
 ---
 
 # React Native Alternate App Icon
@@ -20,11 +20,11 @@ Docs: https://rutvik24.github.io/react-native-alternate-app-icon/docs/agents/ski
 ## Package install
 
 ```bash
-bun add react-native-alternate-app-icon react-native-nitro-modules@0.32.0
+bun add react-native-alternate-app-icon react-native-nitro-modules@0.36.5
 bundle exec pod install --project-directory="ios"
 ```
 
-Requires RN ≥ 0.76. Pin **`react-native-nitro-modules@0.32.0`** (peer dependency).
+Requires RN ≥ 0.76 (including **0.87**). Pin **`react-native-nitro-modules@0.36.5`** (peer dependency; 0.36.2+ required for RN 0.87).
 
 ## Rules
 
@@ -62,7 +62,9 @@ await resetIcon() // or setIcon('Default')
 | iOS icon does not change | Wrong `CFBundleAlternateIcons` key; test on physical device |
 | Android icon unchanged while app open | Background the app — switch is deferred by design |
 | `setIcon` throws / rejects | Name mismatch vs native config |
-| Nitro / hybrid not found | Rebuild after install; run `pod install` on iOS |
+| Nitro / hybrid not found | Rebuild after install; run `pod install` on iOS; pin `react-native-nitro-modules@0.36.5` |
+| iOS `BorrowingReference.hpp` / SwiftVerifyEmittedModuleInterface | Upgrade this library (NitroSound-style podspec: `NITRO_LIBLEVOLUTION=NO`, whole-module Swift); clean DerivedData and re-run `pod install` |
+| Android release `setIcon` / hybrid crash | Ensure `android/consumer-rules.pro` is present in the installed package; no app-level patch needed |
 
 ## More detail
 

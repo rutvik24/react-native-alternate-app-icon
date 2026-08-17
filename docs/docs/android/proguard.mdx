@@ -35,7 +35,7 @@ Prefer `proguard-android-optimize.txt` over the older `proguard-android.txt`. Th
 
 ## What the library provides
 
-The module’s `android/consumer-rules.pro` is merged automatically when your app depends on this package. It keeps:
+The module’s `android/consumer-rules.pro` is merged automatically when your app depends on this package (it is included in the published `files` list). It keeps:
 
 - `com.alternateappicon.**` — Kotlin implementation (`HybridAlternateAppIcon`, package entry)
 - `com.margelo.nitro.alternateappicon.**` — Nitrogen-generated Nitro specs and loaders
@@ -61,7 +61,7 @@ Add rules to `android/app/proguard-rules.pro` only for **your** code (other SDKs
 
 | Symptom | Likely cause |
 | --- | --- |
-| `setIcon` / `getActiveIcon` work in debug but fail in release | Nitro hybrid stripped before consumer rules were bundled — upgrade to a version that ships `consumer-rules.pro` and clean rebuild |
+| `setIcon` / `getActiveIcon` work in debug but fail in release | Nitro hybrid stripped — this package ships `android/consumer-rules.pro`; upgrade and clean rebuild |
 | Crash mentioning `HybridAlternateAppIcon` or `AlternateAppIconOnLoad` | Same as above; confirm `minifyEnabled true` still merges consumer rules from all dependencies |
 | Icon names wrong only in release | Usually a naming mismatch in manifest, not ProGuard — alias suffix must match `setIcon()` argument |
 | `getAllAlternativeIcons()` returns fewer icons than expected | Missing or misnamed `activity-alias` entries, not R8 removing aliases |

@@ -30,7 +30,7 @@ Copy these bullets into whichever file your tool supports:
 
 ```md
 - Use skill `react-native-alternate-app-icon` for setup, API, and troubleshooting.
-- Package: `react-native-alternate-app-icon` + peer `react-native-nitro-modules@0.32.0`.
+- Package: `react-native-alternate-app-icon` + peer `react-native-nitro-modules@0.36.5`.
 - iOS: icon name must match `CFBundleAlternateIcons` / `.appiconset` folder; system alert is expected.
 - Android: icon name = suffix after `MainActivity` in `activity-alias`; switch applies on background.
 - Test icon changes on a physical iOS device when Simulator does not show the alert.
@@ -51,7 +51,7 @@ Add or extend **`AGENTS.md`** at your app root:
 ## Alternate app icons
 
 - Use skill `react-native-alternate-app-icon` for setup and API.
-- Pin `react-native-nitro-modules@0.32.0`.
+- Pin `react-native-nitro-modules@0.36.5`.
 - Android: background app to see launcher icon change.
 ```
 
@@ -69,7 +69,7 @@ globs: **/*.{ts,tsx,js,jsx}
 ---
 
 - Use skill `react-native-alternate-app-icon` for setup and API.
-- Pin `react-native-nitro-modules@0.32.0`.
+- Pin `react-native-nitro-modules@0.36.5`.
 - iOS: CFBundleAlternateIcons keys must match setIcon() names.
 - Android: activity-alias naming; icon updates when app is backgrounded.
 ```
@@ -84,7 +84,7 @@ Docs: [Cursor Skills](https://cursor.com/docs/context/skills) · Install: `-a cu
 ```md
 ## Alternate app icons (react-native-alternate-app-icon)
 
-Follow the `react-native-alternate-app-icon` skill. Pin Nitro Modules 0.32.0.
+Follow the `react-native-alternate-app-icon` skill. Pin Nitro Modules 0.36.5.
 Configure iOS plist and Android activity-alias before calling setIcon().
 ```
 
@@ -97,7 +97,7 @@ Install skill with `-a claude-code`. Docs: [Claude Code Skills](https://code.cla
 
 ```md
 When working on alternate app icons, use the react-native-alternate-app-icon agent skill.
-RN ≥ 0.76, react-native-nitro-modules@0.32.0 required.
+RN ≥ 0.76, react-native-nitro-modules@0.36.5 required.
 ```
 
 Install skill with `-a github-copilot`. Docs: [Copilot Agent Skills](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills).
