@@ -1,5 +1,5 @@
 PODS:
-  - AlternateAppIcon (1.1.0):
+  - AlternateAppIcon (1.2.0):
     - hermes-engine
     - NitroModules
     - RCTRequired
@@ -2138,7 +2138,7 @@ EXTERNAL SOURCES:
     :path: "../../node_modules/react-native/ReactCommon/yoga"
 
 SPEC CHECKSUMS:
-  AlternateAppIcon: 66a06804c3014d1df02bc67c435f9fb57df53b58
+  AlternateAppIcon: c5173d836e8cb0145bbdea9359e6c878234060fe
   FBLazyVector: e97c19a5a442429d1988f182a1940fb08df514da
   hermes-engine: 24c966dce78183fa8a43279d00a292b1bc212e5d
   NitroModules: cea4512d24ff3b88b6eef8804783ef8246f94eb0
